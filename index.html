@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Age to Days Converter</title>
+</head>
+
+<body>
+
+    <!-- years to the days converter -->
+
+    <h2>1. Age to Days Converter</h2>
+    <label>Enter your age (years):</label>
+    <input type="number" id="age" placeholder="e.g. 20">
+    <button onclick="convertAge()">Convert</button>
+
+    <p id="result1"></p>
+
+
+
+    <!-- hour to second converter -->
+
+    <h2>2. Hours to seconds converter</h2>
+    <label>Enter your number of hours:</label>
+    <input type="number" id="hour" placeholder="e.g. 20">
+    <button onclick="converthour()">Convert</button>
+
+    <p id="result2">
+    </p>
+
+    <!-- find the number next to a certain number --->
+    <h2>3. next to a certain number</h2>
+    <label>Enter number:</label>
+    <input type="number" id="nmbr" placeholder="e.g. 20">
+    <button onclick="find_next_nmbr()">next_number</button>
+
+    <p id="result3"> </p>
+
+    <!-- find the number next to a certain number --->
+
+    <h2>4. uppercase name</h2>
+    <label>Enter name:</label>
+    <input type="text" id="txt" placeholder="e.g. asomss">
+    <button onclick="convert_to_upperletter()">Convert</button>
+
+    <p id="result4"></p>
+
+ <h2>5. BMI Calculator</h2>
+
+    <label>Enter your weight (kg):</label>
+    <input type="number" id="weight" placeholder="e.g. 70">
+    <br><br>
+
+    <label>Enter your height (cm):</label>
+    <input type="number" id="height" placeholder="e.g. 170">
+    <br><br>
+
+    <button onclick="calculateBMI()">Calculate BMI</button>
+    <p id="bmiResult"></p>
+
+
+    <!-- Task 6: Random Array -->
+    <h2>6. Random Array - First and Last Element</h2>
+
+    <button onclick="showFirstAndLast()">Generate Random Array</button>
+    <p id="arrayResult"></p>
+    <p id="firstLastResult"></p>
+
+
+        <script src="script.js"></script>
+</body>
+
+</html>
